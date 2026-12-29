@@ -81,6 +81,7 @@ LeetCode---Solutions/
 | [0033-search-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0046-permutations) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0525-contiguous-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -106,6 +107,7 @@ LeetCode---Solutions/
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Two Pointers
 |  |
