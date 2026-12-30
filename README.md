@@ -71,6 +71,7 @@ LeetCode---Solutions/
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0069-sqrtx](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0069-sqrtx) |
 ## Recursion
 |  |
 | ------- |
@@ -107,6 +108,7 @@ LeetCode---Solutions/
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Two Pointers
@@ -127,4 +129,8 @@ LeetCode---Solutions/
 |  |
 | ------- |
 | [0046-permutations](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0046-permutations) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
