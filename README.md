@@ -87,6 +87,7 @@ LeetCode---Solutions/
 | [0525-contiguous-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0875-koko-eating-bananas) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1590-make-sum-divisible-by-p](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
@@ -113,6 +114,7 @@ LeetCode---Solutions/
 | [0074-search-a-2d-matrix](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0875-koko-eating-bananas) |
 ## Two Pointers
 |  |
 | ------- |
