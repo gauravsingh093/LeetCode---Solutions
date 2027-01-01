@@ -91,6 +91,7 @@ LeetCode---Solutions/
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1590-make-sum-divisible-by-p](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 ## Hash Table
 |  |
@@ -117,6 +118,7 @@ LeetCode---Solutions/
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Two Pointers
 |  |
 | ------- |
