@@ -84,6 +84,7 @@ LeetCode---Solutions/
 | [0046-permutations](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0410-split-array-largest-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -103,6 +104,7 @@ LeetCode---Solutions/
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
@@ -116,6 +118,7 @@ LeetCode---Solutions/
 | [0069-sqrtx](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0410-split-array-largest-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0410-split-array-largest-sum) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -134,6 +137,7 @@ LeetCode---Solutions/
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/gauravsingh093/LeetCode---Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Backtracking
 |  |
@@ -147,4 +151,8 @@ LeetCode---Solutions/
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0074-search-a-2d-matrix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/gauravsingh093/LeetCode---Solutions/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
